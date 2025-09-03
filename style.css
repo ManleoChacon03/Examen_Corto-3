@@ -1,0 +1,43 @@
+body {
+    background: #202020;
+    color: #fff;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+.game-board-container {
+    display: flex;
+    justify-content: center;
+}
+
+/* El tablero principal del juego */
+.game-board {
+    display: grid;
+    /* 10 columnas y 20 filas */
+    grid-template-columns: repeat(10, 30px);
+    grid-template-rows: repeat(20, 30px);
+    background-color: #000;
+    border: 3px solid #555;
+    width: 300px; /* 10 columnas * 30px */
+    height: 600px; /* 20 filas * 30px */
+}
+
+/* Cada celda individual del tablero */
+.game-board div {
+    width: 30px;
+    height: 30px;
+    box-sizing: border-box; /* Para que el borde no aumente el tamaño */
+}
+
+/* Clases para los diferentes colores de los Tetrominós */
+.tetromino {
+    border: 1px solid rgba(0, 0, 0, 0.3); /* Un borde sutil para cada bloque */
+}
+
+.l-tetromino { background-color: orange; }
+.j-tetromino { background-color: blue; }
+.i-tetromino { background-color: cyan; }
+.o-tetromino { background-color: yellow; }
+.s-tetromino { background-color: green; }
+.z-tetromino { background-color: red; }
+.t-tetromino { background-color: purple; }
